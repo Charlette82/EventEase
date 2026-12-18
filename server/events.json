@@ -1,0 +1,29 @@
+[
+  {
+    "id": "3",
+    "name": "Charity Football Match",
+    "category": "Sports",
+    "location": "Birmingham",
+    "date": "2026-12-29",
+    "description": "Join a friendly football match supporting a local charity.",
+    "registrations": 9
+  },
+  {
+    "id": "1796822752219",
+    "name": "Santa's Grotto",
+    "category": "Community",
+    "location": "Stratford",
+    "date": "2026-12-24",
+    "description": "Come along to Santa's Grotto for some festive fun and treats.  Meet Santa's elves people from the community and get a gift from Santa. From 11am - 7pm",
+    "registrations": 8
+  },
+  {
+    "id": "1796903342265",
+    "name": "Winter Wonderland",
+    "category": "Community",
+    "location": "Victoria Park",
+    "date": "2026-12-12",
+    "description": "Magical Winter Wonderland - A festive Christmas event for all the community, come down and visits all the Christmas stalls. For kids of all ages and adults, free entrance but must book rides and Grotto in advance from the 12th December 2026 - 12th January 2027",
+    "registrations": 10
+  }
+]
